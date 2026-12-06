@@ -1,0 +1,20 @@
+:root{
+     --color-primary: #6366f1;
+    --color-secondary: #8b5cf6;
+    --color-accent: #ec4899;
+}
+.btnColor{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    
+}
+.btnColor:hover{
+    transform: scale(1.1);
+    border: 2px solid  var(--color-primary);
+}
+.btnColor:focus{
+outline: 2px solid var(--color-primary);
+ outline-offset: 2px;
+}
+
