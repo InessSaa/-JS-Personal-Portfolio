@@ -22,3 +22,8 @@ outline: 2px solid var(--color-primary);
 outline: 2px solid var(--color-primary);
  outline-offset: 2px;
 }
+
+::selection {
+    background-color: var(--color-primary);
+    color: #ffffff;
+}
